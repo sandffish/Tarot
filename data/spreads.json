@@ -1,0 +1,597 @@
+[
+  {
+    "stage": {
+      "width": 1000,
+      "height": 700
+    },
+    "custom": false,
+    "connections": [],
+    "id": "single",
+    "name": "单牌指引",
+    "en": "Single Card Guidance",
+    "category": "日常",
+    "difficulty": "入门",
+    "cardCount": 1,
+    "description": "用一张牌抓住此刻最核心的讯息，适合一事一问或快速确认能量。",
+    "readingApproach": "先确认问题是否足够聚焦；围绕这张牌的核心张力，分别观察正位时的直接表达与逆位时的阻滞或内化。不要在一张牌上追加过多牌义，最后把讯息落回一个当下可验证的行动或观察。",
+    "useCases": [
+      "今日能量",
+      "一事一问",
+      "快速确认"
+    ],
+    "positions": [
+      {
+        "order": 1,
+        "label": "当下讯息",
+        "description": "此刻最需要被看见的核心能量。",
+        "readingGuide": "先描述这张牌给你的第一印象，再回到问题：它提醒你注意什么？",
+        "x": 500,
+        "y": 360,
+        "rotation": 0
+      }
+    ]
+  },
+  {
+    "stage": {
+      "width": 1000,
+      "height": 700
+    },
+    "custom": false,
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "id": "timeline",
+    "name": "时间之流",
+    "en": "Past · Present · Future",
+    "category": "日常",
+    "difficulty": "入门",
+    "cardCount": 3,
+    "description": "查看一个问题的来路、当下与可能走向，帮助整理事情的发展脉络。",
+    "readingApproach": "先按过去—现在—未来的顺序读，再把三张牌连成一条能量变化线：过去留下什么惯性，现在的主要矛盾是什么，未来趋势朝哪里走。特别核对现在如何承接过去、未来是否只是当前惯性的延伸；未来位只作趋势，不作保证。",
+    "useCases": [
+      "日常反思",
+      "关系变化",
+      "项目进展"
+    ],
+    "positions": [
+      {
+        "order": 1,
+        "label": "过去",
+        "description": "塑造当前处境的背景、惯性或已经发生的影响。",
+        "readingGuide": "区分事实与记忆：这里有什么仍在影响现在？",
+        "x": 230,
+        "y": 360,
+        "rotation": 0
+      },
+      {
+        "order": 2,
+        "label": "现在",
+        "description": "当下最真实的能量与主要矛盾。",
+        "readingGuide": "观察这张牌如何承接过去，又如何指向下一步。",
+        "x": 500,
+        "y": 360,
+        "rotation": 0
+      },
+      {
+        "order": 3,
+        "label": "未来",
+        "description": "若当前趋势延续，可能展开的方向。",
+        "readingGuide": "把它当作趋势而非保证，找出你能改变的部分。",
+        "x": 770,
+        "y": 360,
+        "rotation": 0
+      }
+    ]
+  },
+  {
+    "stage": {
+      "width": 1000,
+      "height": 700
+    },
+    "custom": false,
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "id": "crossroads",
+    "name": "十字路口",
+    "en": "The Crossroads",
+    "category": "决策",
+    "difficulty": "进阶",
+    "cardCount": 5,
+    "description": "把一个决定拆成两条路径，分别观察行动方向与其可能结果。",
+    "readingApproach": "先读现状，确认真正需要决定的是什么；再分别读 A、B 的行动姿态与结果，比较两条路径的代价、机会与长期一致性。不要把结果位当作宿命，最后回到现状位，指出哪个条件会改变选择的优先级。",
+    "useCases": [
+      "二选一",
+      "职业选择",
+      "关系决定"
+    ],
+    "positions": [
+      {
+        "order": 1,
+        "label": "现状",
+        "description": "决策发生时的真实处境与核心张力。",
+        "readingGuide": "先看什么让选择变得困难，再避免把想象当成事实。",
+        "x": 500,
+        "y": 360,
+        "rotation": 0
+      },
+      {
+        "order": 2,
+        "label": "选项 A",
+        "description": "选择 A 的行动姿态与关键条件。",
+        "readingGuide": "这条路径需要你付出什么？它真正吸引你的是什么？",
+        "x": 235,
+        "y": 190,
+        "rotation": 0
+      },
+      {
+        "order": 3,
+        "label": "A 的结果",
+        "description": "若沿 A 推进，当前趋势可能带来的结果。",
+        "readingGuide": "结果是否可承受？它与你的长期价值一致吗？",
+        "x": 235,
+        "y": 540,
+        "rotation": 0
+      },
+      {
+        "order": 4,
+        "label": "选项 B",
+        "description": "选择 B 的行动姿态与关键条件。",
+        "readingGuide": "这条路径在回避什么，又会打开什么？",
+        "x": 765,
+        "y": 190,
+        "rotation": 0
+      },
+      {
+        "order": 5,
+        "label": "B 的结果",
+        "description": "若沿 B 推进，当前趋势可能带来的结果。",
+        "readingGuide": "把两条结果放在一起比较，而不是只看眼前安慰。",
+        "x": 765,
+        "y": 540,
+        "rotation": 0
+      }
+    ]
+  },
+  {
+    "stage": {
+      "width": 1000,
+      "height": 700
+    },
+    "custom": false,
+    "connections": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "id": "relationship",
+    "name": "关系之镜",
+    "en": "Relationship Mirror",
+    "category": "关系",
+    "difficulty": "进阶",
+    "cardCount": 5,
+    "description": "观察双方各自的状态、关系动力、阻力与可调整的方向。",
+    "readingApproach": "先分别读“我”和“对方”，避免把一方投射当成另一方事实；再以关系现状与阻碍判断互动循环，最后用建议位提出双方可执行的调整。关注两侧牌的能量是否失衡、谁在推进或退让，以及同一张力在两张牌中是否重复出现。",
+    "useCases": [
+      "亲密关系",
+      "合作关系",
+      "沟通困境"
+    ],
+    "positions": [
+      {
+        "order": 1,
+        "label": "我",
+        "description": "问卜者在这段关系中的状态、需求与投射。",
+        "readingGuide": "把感受和事实分开：我真正需要的是什么？",
+        "x": 245,
+        "y": 205,
+        "rotation": 0
+      },
+      {
+        "order": 2,
+        "label": "对方",
+        "description": "对方当前的能量与可能的立场。",
+        "readingGuide": "不要替他做心理判断，只观察牌面呈现的姿态。",
+        "x": 755,
+        "y": 205,
+        "rotation": 0
+      },
+      {
+        "order": 3,
+        "label": "关系现状",
+        "description": "双方互动形成的关系场与核心动力。",
+        "readingGuide": "这段关系的真实节奏是什么？谁在推动，谁在退让？",
+        "x": 500,
+        "y": 360,
+        "rotation": 0
+      },
+      {
+        "order": 4,
+        "label": "阻碍",
+        "description": "让关系停滞或失衡的关键因素。",
+        "readingGuide": "阻碍未必是对方，也可能是共同的恐惧或结构问题。",
+        "x": 315,
+        "y": 565,
+        "rotation": 0
+      },
+      {
+        "order": 5,
+        "label": "建议",
+        "description": "下一步更适合采取的态度与行动。",
+        "readingGuide": "建议应具体到可执行的行为，而不是一句空泛的“多沟通”。",
+        "x": 685,
+        "y": 565,
+        "rotation": 0
+      }
+    ]
+  },
+  {
+    "stage": {
+      "width": 1000,
+      "height": 700
+    },
+    "custom": false,
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "id": "career",
+    "name": "事业罗盘",
+    "en": "Career Compass",
+    "category": "事业",
+    "difficulty": "进阶",
+    "cardCount": 5,
+    "description": "从现状、阻力、资源、机会与行动五个方向梳理职业课题。",
+    "readingApproach": "先区分外部处境与个人感受，再依次核对阻力、资源、机会与行动。重点观察阻力是能力、资源还是方向不一致，资源能否直接转化为行动；机会必须同时说明代价，最后把建议收束为一个短期可执行步骤。",
+    "useCases": [
+      "职业方向",
+      "跳槽评估",
+      "项目推进"
+    ],
+    "positions": [
+      {
+        "order": 1,
+        "label": "现状",
+        "description": "当前工作处境与真实能量。",
+        "readingGuide": "区分外部条件与自己长期积累的疲惫。",
+        "x": 500,
+        "y": 360,
+        "rotation": 0
+      },
+      {
+        "order": 2,
+        "label": "阻碍",
+        "description": "限制推进的关键阻力。",
+        "readingGuide": "它是能力问题、资源问题，还是方向不一致？",
+        "x": 240,
+        "y": 205,
+        "rotation": 0
+      },
+      {
+        "order": 3,
+        "label": "资源",
+        "description": "已经拥有但可能被忽略的支持。",
+        "readingGuide": "找出可以立即调用的人、技能或条件。",
+        "x": 240,
+        "y": 545,
+        "rotation": 0
+      },
+      {
+        "order": 4,
+        "label": "机会",
+        "description": "值得留意的新窗口或外部变化。",
+        "readingGuide": "机会是否与你的长期目标一致？代价是什么？",
+        "x": 760,
+        "y": 205,
+        "rotation": 0
+      },
+      {
+        "order": 5,
+        "label": "行动",
+        "description": "当下最值得执行的一步。",
+        "readingGuide": "把建议压缩成一个本周能完成的动作。",
+        "x": 760,
+        "y": 545,
+        "rotation": 0
+      }
+    ]
+  },
+  {
+    "stage": {
+      "width": 1000,
+      "height": 700
+    },
+    "custom": false,
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "id": "horseshoe",
+    "name": "马蹄铁",
+    "en": "Horseshoe Spread",
+    "category": "综合",
+    "difficulty": "进阶",
+    "cardCount": 7,
+    "description": "沿一条弧形时间线观察问题的来路、隐藏因素、阻力、影响、建议与结果。",
+    "readingApproach": "先沿时间线读过去、现在与隐藏因素，找出反复出现的模式；再以核心位统摄全局，核对阻碍与外部影响各自占多大比重。建议与结果位要连读：哪些阻力可被行动改变，哪些结果只是当前趋势的提醒。",
+    "useCases": [
+      "综合问题",
+      "阶段复盘",
+      "复杂决策"
+    ],
+    "positions": [
+      {
+        "order": 1,
+        "label": "过去",
+        "description": "问题的起源与已经形成的惯性。",
+        "readingGuide": "找到仍在重复的模式，而不是追究谁对谁错。",
+        "x": 120,
+        "y": 500,
+        "rotation": 0
+      },
+      {
+        "order": 2,
+        "label": "现在",
+        "description": "当前处境的主要能量。",
+        "readingGuide": "先确认问题真的如你描述的那样吗？",
+        "x": 250,
+        "y": 350,
+        "rotation": 0
+      },
+      {
+        "order": 3,
+        "label": "隐藏因素",
+        "description": "表面之下尚未被看见的部分。",
+        "readingGuide": "它可能来自潜意识、他人立场或未说出口的需要。",
+        "x": 375,
+        "y": 235,
+        "rotation": 0
+      },
+      {
+        "order": 4,
+        "label": "核心",
+        "description": "整个问题的关键枢纽。",
+        "readingGuide": "如果只能带走一条讯息，这张牌要你记住什么？",
+        "x": 500,
+        "y": 190,
+        "rotation": 0
+      },
+      {
+        "order": 5,
+        "label": "阻碍",
+        "description": "让局面难以推进的主要阻力。",
+        "readingGuide": "把外部阻力与内在抗拒分别列出来。",
+        "x": 625,
+        "y": 235,
+        "rotation": 0
+      },
+      {
+        "order": 6,
+        "label": "他人影响",
+        "description": "相关他人的态度或环境力量。",
+        "readingGuide": "哪些影响在你的控制范围内？",
+        "x": 750,
+        "y": 350,
+        "rotation": 0
+      },
+      {
+        "order": 7,
+        "label": "可能结果",
+        "description": "当前趋势合流后的方向。",
+        "readingGuide": "结果不是命令，而是提醒你调整行动的信号。",
+        "x": 880,
+        "y": 500,
+        "rotation": 0
+      }
+    ]
+  },
+  {
+    "stage": {
+      "width": 1000,
+      "height": 700
+    },
+    "custom": false,
+    "connections": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "id": "celtic-cross",
+    "name": "凯尔特十字",
+    "en": "Celtic Cross",
+    "category": "经典",
+    "difficulty": "高级",
+    "cardCount": 10,
+    "description": "以十字与权杖结构做全景分析，适合复杂问题、长期课题与多因素交织的处境。",
+    "readingApproach": "先读十字核心 1-2 位，确认问题与挑战的张力；再读根基、近期过去与目标，理解现状的来路。随后用自我、环境、希望与恐惧补足内外条件，最后才读近期未来与结果。把第 9 位作为第 10 位的解释钥匙，并回看前九位找出最能改变结果的杠杆。",
+    "useCases": [
+      "复杂问题",
+      "长期课题",
+      "全面复盘"
+    ],
+    "positions": [
+      {
+        "order": 1,
+        "label": "现状",
+        "description": "问题的核心状态与当前能量。",
+        "readingGuide": "先描述最突出的张力，不急着寻找解法。",
+        "x": 330,
+        "y": 315,
+        "rotation": 0
+      },
+      {
+        "order": 2,
+        "label": "挑战",
+        "description": "横切现状的阻力、互补力量或未被整合的部分。",
+        "readingGuide": "它可能不是敌人，而是让局面保持平衡的另一极。",
+        "x": 495,
+        "y": 315,
+        "rotation": 90
+      },
+      {
+        "order": 3,
+        "label": "根基",
+        "description": "潜意识、深层原因与支撑现状的底层结构。",
+        "readingGuide": "观察那些不愿被说出口却一直影响选择的因素。",
+        "x": 330,
+        "y": 540,
+        "rotation": 0
+      },
+      {
+        "order": 4,
+        "label": "近期过去",
+        "description": "正在离开、但仍有余波的影响。",
+        "readingGuide": "什么正在结束？它留下了什么经验？",
+        "x": 150,
+        "y": 315,
+        "rotation": 0
+      },
+      {
+        "order": 5,
+        "label": "目标",
+        "description": "意识层面追求的理想、目标或期待。",
+        "readingGuide": "这个目标真的是你的，还是外界替你设定的？",
+        "x": 640,
+        "y": 315,
+        "rotation": 0
+      },
+      {
+        "order": 6,
+        "label": "近期未来",
+        "description": "即将进入的能量与可预期的发展。",
+        "readingGuide": "下一步会先出现在哪里：关系、工作还是内在状态？",
+        "x": 790,
+        "y": 315,
+        "rotation": 0
+      },
+      {
+        "order": 7,
+        "label": "自我",
+        "description": "问卜者此刻的姿态、能力与盲点。",
+        "readingGuide": "你在这件事中扮演什么角色？",
+        "x": 915,
+        "y": 80,
+        "rotation": 0
+      },
+      {
+        "order": 8,
+        "label": "环境",
+        "description": "他人、组织与外部条件构成的环境。",
+        "readingGuide": "哪些外部力量值得借力，哪些需要设边界？",
+        "x": 915,
+        "y": 255,
+        "rotation": 0
+      },
+      {
+        "order": 9,
+        "label": "希望与恐惧",
+        "description": "期待与担忧共用的心理焦点。",
+        "readingGuide": "你最希望发生什么？最害怕发生什么？两者是否指向同一件事？",
+        "x": 915,
+        "y": 430,
+        "rotation": 0
+      },
+      {
+        "order": 10,
+        "label": "结果",
+        "description": "当前多方力量合流后的趋势方向。",
+        "readingGuide": "结果可以被行动改变；回到前九张，找出最可调整的杠杆。",
+        "x": 915,
+        "y": 605,
+        "rotation": 0
+      }
+    ]
+  }
+]

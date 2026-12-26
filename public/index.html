@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ec">
+  <title>ARCANA DESK · 塔罗师牌阵工作台</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell" id="app">
+    <header class="app-header">
+      <button class="brand" type="button" data-action="show-panel" data-panel="sessions" title="返回会话">
+        <span class="brand-mark">AD</span>
+        <span class="brand-text">
+          <strong>ARCANA DESK</strong>
+          <small>塔罗师牌阵工作台</small>
+        </span>
+      </button>
+      <div class="header-context" id="header-context">
+        <span class="context-label">当前场次</span>
+        <strong id="header-session-name">正在载入…</strong>
+      </div>
+      <div class="header-actions">
+        <span class="model-badge" id="model-badge"><i></i><span>本地模式</span></span>
+        <button class="btn btn-ghost btn-small mobile-only" type="button" data-action="toggle-sidebar">会话</button>
+        <button class="btn btn-ghost btn-small" type="button" data-action="open-settings">
+          模型
+        </button>
+        <button class="btn btn-gold btn-small" type="button" data-action="agent-draw">
+          Agent 抽牌
+        </button>
+        <button class="btn btn-ghost btn-small" type="button" data-action="toggle-presentation" id="presentation-btn">展示</button>
+        <button class="btn btn-ghost btn-small mobile-only" type="button" data-action="toggle-inspector">牌义</button>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+          <div class="segmented-tabs" role="tablist">
+            <button class="segmented-tab is-active" type="button" data-action="sidebar-tab" data-tab="sessions">会话</button>
+            <button class="segmented-tab" type="button" data-action="sidebar-tab" data-tab="spreads">牌阵</button>
+          </div>
+          <button class="icon-btn" type="button" data-action="new-session" title="新建会话" aria-label="新建会话">＋</button>
+        </div>
+        <div class="sidebar-content" id="sidebar-content"></div>
+        <section class="notes-section" id="notes-section">
+          <div class="notes-heading">
+            <div>
+              <span class="eyebrow">本场备注</span>
+              <small>自动保存 · 会加入 AI 上下文</small>
+            </div>
+            <span class="char-count" id="notes-count">0</span>
+          </div>
+          <textarea id="session-notes" rows="5" placeholder="客户背景、沟通禁忌、你的观察、后续跟进…"></textarea>
+        </section>
+      </aside>
+
+      <main class="workspace" id="workspace">
+        <section class="session-bar">
+          <div class="session-fields">
+            <label class="field compact-field">
+              <span>客户</span>
+              <input id="client-alias" type="text" maxlength="40" placeholder="未命名客户" autocomplete="off">
+            </label>
+            <label class="field question-field">
+              <span>本次问题</span>
+              <input id="session-question" type="text" maxlength="220" placeholder="写下客户的问题，或稍后在对话中补充背景…" autocomplete="off">
+            </label>
+          </div>
+          <div class="session-meta-actions">
+            <button class="status-pill" type="button" data-action="toggle-session-status" id="session-status">进行中</button>
+            <button class="icon-btn subtle" type="button" data-action="delete-session" title="删除本场会话" aria-label="删除本场会话">×</button>
+          </div>
+        </section>
+
+        <section class="stage-section" id="stage-section">
+          <div class="spread-hero">
+            <div class="spread-title-block">
+              <span class="eyebrow" id="spread-category">牌阵</span>
+              <h1 id="spread-name">正在载入</h1>
+              <p id="spread-description"></p>
+            </div>
+            <div class="spread-meta" id="spread-meta"></div>
+          </div>
+
+          <div class="spread-approach" id="spread-approach" hidden>
+            <span>解读思路</span>
+            <p id="spread-approach-text"></p>
+          </div>
+
+          <div class="stage-wrap">
+            <div class="stage" id="tarot-stage" aria-label="牌阵画布"></div>
+            <div class="stage-empty-hint" id="stage-empty-hint">从底部牌库拖入一张牌，或使用 Agent 自主抽牌</div>
+          </div>
+
+          <div class="stage-toolbar">
+            <div class="toolbar-group">
+              <button class="btn btn-soft" type="button" data-action="random-fill">随机填充</button>
+              <button class="btn btn-soft" type="button" data-action="quick-fill">＋ 快速录入</button>
+              <button class="btn btn-soft" type="button" data-action="toggle-guide">牌位注释</button>
+              <span class="stage-layout-hint">拖动牌位调整布局 · 自动保存</span>
+            </div>
+            <div class="toolbar-group">
+              <button class="btn btn-quiet" type="button" data-action="clear-slots">清空牌面</button>
+              <button class="btn btn-quiet" type="button" data-action="toggle-library" id="library-toggle">收起牌库</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="guide-section" id="guide-section"></section>
+
+        <section class="card-library is-open" id="card-library">
+          <div class="library-head">
+            <div class="library-title">
+              <span class="eyebrow">牌库</span>
+              <strong>78 张牌的完整释义</strong>
+            </div>
+            <div class="library-filters" id="library-filters"></div>
+            <label class="library-search">
+              <span>⌕</span>
+              <input id="library-search" type="search" placeholder="搜索牌名 / 关键词 / Enter 快速放入" autocomplete="off">
+            </label>
+            <button class="icon-btn subtle" type="button" data-action="toggle-library" title="收起牌库">⌄</button>
+          </div>
+          <div class="library-body" id="library-grid"></div>
+        </section>
+      </main>
+
+      <aside class="inspector" id="inspector">
+        <div class="inspector-tabs" role="tablist">
+          <button class="inspector-tab is-active" type="button" data-action="inspector-tab" data-tab="card">牌义</button>
+          <button class="inspector-tab" type="button" data-action="inspector-tab" data-tab="reading">牌阵解读 <span class="tab-dot"></span></button>
+        </div>
+        <div class="inspector-body" id="inspector-body"></div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="modal-root" id="modal-root"></div>
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

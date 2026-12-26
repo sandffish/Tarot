@@ -1,0 +1,17 @@
+{
+  "name": "arcana-desk",
+  "version": "0.4.0",
+  "private": true,
+  "description": "面向塔罗师的一站式牌阵、会话与 AI 辅助解读工作台",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --no-open",
+    "test": "node --test",
+    "check": "node --check server.js && node --check public/js/app.js && node --check public/js/api.js && node --check public/js/state.js && node --check public/js/ui.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "UNLICENSED"
+}
